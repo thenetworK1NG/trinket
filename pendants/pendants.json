@@ -1,0 +1,14 @@
+[
+  {
+    "path": "pendants/trinkets/pendant.glb",
+    "yOffset": 5.3,
+    "name": "shark",
+    "collisionOffset": 0.05
+  },
+  {
+    "path": "pendants/trinkets/pendant2.glb",
+    "yOffset": 5.3,
+    "name": "pendant2",
+    "collisionOffset": 0.01
+  }
+]
